@@ -1,0 +1,14 @@
+.nav-left { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+.nav-links { display: flex; gap: .25rem; }
+.nav-links a { text-decoration: none; color: var(--muted); padding: .3rem .7rem; border-radius: 8px; font-weight: 600; }
+.nav-links a:hover { background: #eef1f9; }
+.nav-links a.active { background: #edf2ff; color: var(--primary); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.stats .card { margin-bottom: 0; text-align: center; }
+.stats .big { font-size: 1.7rem; }
+.chart-box { width: 100%; height: 280px; }
+.session-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.session-info { flex: 1; min-width: 220px; }
+.session-metrics { display: flex; gap: .4rem; flex-wrap: wrap; margin-top: .4rem; }
+.session-actions { display: flex; gap: .5rem; }
+.session-detail { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: 1rem; }
