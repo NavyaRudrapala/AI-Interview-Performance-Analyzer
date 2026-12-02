@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from routes import transcription
+from routes import analysis          # NEW (Varsha)
 from services.whisper_service import MODEL_NAME, get_model
 
 
@@ -26,6 +27,7 @@ app.add_middleware(
 )
 
 app.include_router(transcription.router)
+app.include_router(analysis.router, prefix="/api")   # NEW (Varsha)
 
 
 @app.get("/api/health")
